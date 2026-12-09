@@ -3301,6 +3301,55 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@pagefind/darwin-arm64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@pagefind/darwin-arm64@npm:1.6.0"
+  conditions: os=darwin & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@pagefind/darwin-x64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@pagefind/darwin-x64@npm:1.6.0"
+  conditions: os=darwin & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@pagefind/freebsd-x64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@pagefind/freebsd-x64@npm:1.6.0"
+  conditions: os=freebsd & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@pagefind/linux-arm64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@pagefind/linux-arm64@npm:1.6.0"
+  conditions: os=linux & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@pagefind/linux-x64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@pagefind/linux-x64@npm:1.6.0"
+  conditions: os=linux & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@pagefind/windows-arm64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@pagefind/windows-arm64@npm:1.6.0"
+  conditions: os=win32 & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@pagefind/windows-x64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@pagefind/windows-x64@npm:1.6.0"
+  conditions: os=win32 & cpu=x64
+  languageName: node
+  linkType: hard
+
 "@peculiar/asn1-cms@npm:^2.11.1, @peculiar/asn1-cms@npm:^2.6.0":
   version: 2.11.1
   resolution: "@peculiar/asn1-cms@npm:2.11.1"
@@ -4566,11 +4615,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vantagecompute/docusaurus-theme@npm:^0.5.7":
-  version: 0.5.7
-  resolution: "@vantagecompute/docusaurus-theme@npm:0.5.7"
+"@vantagecompute/docusaurus-theme@npm:^0.5.9":
+  version: 0.5.9
+  resolution: "@vantagecompute/docusaurus-theme@npm:0.5.9"
   dependencies:
     clsx: "npm:^2.1.1"
+    pagefind: "npm:^1.6.0"
     unist-util-visit: "npm:^5.1.0"
   peerDependencies:
     "@docusaurus/core": ^3.0.0
@@ -4579,7 +4629,7 @@ __metadata:
     "@docusaurus/theme-mermaid": ^3.0.0
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
-  checksum: 10c0/43764aa70cd2a5f339f890ccaf3ecdc90c0339c3fce0eec4e2f7a4f0d1f8b45e20a4e9954dd694dd4cd7cb4af7efce518d7a77b4512bea182a431d1e8d0efe3b
+  checksum: 10c0/049867d49cb7a58410b3ed29d8683aa9f1a4eb50e3c9235ef37ae7f301cc9d495ce88d5bffec6b33b6af61c4b47fba8b1ef492bf24f2208fb6998f398858efc2
   languageName: node
   linkType: hard
 
@@ -4959,7 +5009,7 @@ __metadata:
     "@docusaurus/tsconfig": "npm:^3.10.2"
     "@docusaurus/types": "npm:^3.10.2"
     "@mdx-js/react": "npm:^3.1.1"
-    "@vantagecompute/docusaurus-theme": "npm:^0.5.7"
+    "@vantagecompute/docusaurus-theme": "npm:^0.5.9"
     clsx: "npm:^2.1.1"
     docusaurus-plugin-llms: "npm:^0.6.2"
     prism-react-renderer: "npm:^2.4.1"
@@ -10450,6 +10500,38 @@ __metadata:
   version: 1.9.0
   resolution: "package-manager-detector@npm:1.9.0"
   checksum: 10c0/c901b08e9d284e9b517d27be1783fc279f3e814fac9de4c30441129a3a4b1475b16314ff95b98268daf49e20d5076478c50bc7b1b3ff8a591eb39f03f02dbb16
+  languageName: node
+  linkType: hard
+
+"pagefind@npm:^1.6.0":
+  version: 1.6.0
+  resolution: "pagefind@npm:1.6.0"
+  dependencies:
+    "@pagefind/darwin-arm64": "npm:1.6.0"
+    "@pagefind/darwin-x64": "npm:1.6.0"
+    "@pagefind/freebsd-x64": "npm:1.6.0"
+    "@pagefind/linux-arm64": "npm:1.6.0"
+    "@pagefind/linux-x64": "npm:1.6.0"
+    "@pagefind/windows-arm64": "npm:1.6.0"
+    "@pagefind/windows-x64": "npm:1.6.0"
+  dependenciesMeta:
+    "@pagefind/darwin-arm64":
+      optional: true
+    "@pagefind/darwin-x64":
+      optional: true
+    "@pagefind/freebsd-x64":
+      optional: true
+    "@pagefind/linux-arm64":
+      optional: true
+    "@pagefind/linux-x64":
+      optional: true
+    "@pagefind/windows-arm64":
+      optional: true
+    "@pagefind/windows-x64":
+      optional: true
+  bin:
+    pagefind: lib/runner/bin.cjs
+  checksum: 10c0/7bb388910d3271f274d25054eff34a33dfffb6b1b22ee366a1cbb389e9f86e0a0b72e715c958ac8a0afe8446cea6c65c33d87b8392ed2db2924302880e5126df
   languageName: node
   linkType: hard
 
