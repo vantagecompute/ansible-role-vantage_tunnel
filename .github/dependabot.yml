@@ -1,4 +1,5 @@
-# Dependency bumps arrive as reviewed pull requests. The docs workflows build
+# Dependency bumps arrive as reviewed pull requests, except theme patch bumps,
+# which theme-update.yml builds and merges. The docs workflows build
 # from the committed lockfile only, so this is how a new
 # @vantagecompute/docusaurus-theme release reaches the site.
 version: 2
@@ -11,5 +12,10 @@ updates:
     schedule:
       interval: weekly
     groups:
+      # Alone in its PR, so theme-update.yml can merge a theme patch by itself.
+      theme:
+        patterns: ["@vantagecompute/docusaurus-theme"]
+        update-types: ["patch"]
       docs-deps:
         patterns: ["*"]
+        exclude-patterns: ["@vantagecompute/docusaurus-theme"]
