@@ -11,6 +11,10 @@ updates:
       include: scope
     schedule:
       interval: weekly
+    # New releases wait 3 days (Dependabot's default), except our own theme.
+    cooldown:
+      default-days: 3
+      exclude: ["@vantagecompute/docusaurus-theme"]
     groups:
       # Alone in its PR, so theme-update.yml can merge a theme patch by itself.
       theme:
