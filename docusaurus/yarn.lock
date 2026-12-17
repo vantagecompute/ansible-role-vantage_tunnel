@@ -4615,9 +4615,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vantagecompute/docusaurus-theme@npm:^0.5.10":
-  version: 0.5.10
-  resolution: "@vantagecompute/docusaurus-theme@npm:0.5.10"
+"@vantagecompute/docusaurus-theme@npm:^0.5.11":
+  version: 0.5.11
+  resolution: "@vantagecompute/docusaurus-theme@npm:0.5.11"
   dependencies:
     clsx: "npm:^2.1.1"
     pagefind: "npm:^1.6.0"
@@ -4632,7 +4632,7 @@ __metadata:
   peerDependenciesMeta:
     "@docusaurus/theme-mermaid":
       optional: true
-  checksum: 10c0/6189fcf7df0a7096dd5af34bbd490d80e7b2e8ae887ca09ea36342913c6e7d0592b8d8d7e929b3366e94f66ae9936e8e262be8a93fa4747ad3d28752129c3a95
+  checksum: 10c0/6638604b9b3eb7fc38eb06e5d9d20a259dfa9caeac9a54738b9320f939ea9fb59306de1791bd89934bd334c65caee4f3be61e90945b00e7eaab2806a20013c2a
   languageName: node
   linkType: hard
 
@@ -5012,7 +5012,7 @@ __metadata:
     "@docusaurus/tsconfig": "npm:^3.10.2"
     "@docusaurus/types": "npm:^3.10.2"
     "@mdx-js/react": "npm:^3.1.1"
-    "@vantagecompute/docusaurus-theme": "npm:^0.5.10"
+    "@vantagecompute/docusaurus-theme": "npm:^0.5.11"
     clsx: "npm:^2.1.1"
     docusaurus-plugin-llms: "npm:^0.6.2"
     prism-react-renderer: "npm:^2.4.1"
